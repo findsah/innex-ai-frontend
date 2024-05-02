@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'CircularStd';
+  font-weight: 400;
+  font-style: normal;
+  src: local('CircularStd'), url('CircularStd-Book.otf') format('opentype');
+}
+@font-face {
+  font-family: 'CircularStd';
+  font-weight: 500;
+  font-style: normal;
+  src: local('CircularStd'), url('CircularStd-Medium.otf') format('opentype');
+}
+@font-face {
+  font-family: 'CircularStd';
+  font-weight: 700;
+  font-style: normal;
+  src: local('CircularStd'), url('CircularStd-Bold.otf') format('opentype');
+}
+
+/* my new fonts */
+@font-face {
+  font-family: 'Abel';
+  font-weight: 400;
+  font-style: normal;
+  src: local('Abel'), url('Abel-Regular.ttf') format('opentype');
+}
+@font-face {
+  font-family: 'Abel';
+  font-weight: 400;
+  font-style: normal;
+  src: local('Abel'), url('Tajawal-Regular.ttf') format('opentype');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-weight: 500;
+  font-style: normal;
+  src: local('Tajawal'), url('Tajawal-Medium.ttf') format('opentype');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-weight: 700;
+  font-style: normal;
+  src: local('Tajawal'), url('Tajawal-Bold.ttf') format('opentype');
+}
