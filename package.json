@@ -60,7 +60,7 @@
     "formik": "^2.4.3",
     "framer-motion": "^10.16.0",
     "highlight.js": "^11.8.0",
-    "i18next": "^23.4.4",
+    "i18next": "^23.16.8",
     "i18next-browser-languagedetector": "^7.1.0",
     "jsonwebtoken": "^9.0.1",
     "jwt-decode": "^3.1.2",
